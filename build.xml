@@ -8,7 +8,7 @@
     <property name="lib.dir" value="lib"/>
     <property name="sample.class" value="javaProj.sample"/>
 
-    <!-- ===== Clean target===== -->
+    <!-- ===== build Clean target===== -->
     <target name="clean">
         <delete dir="${build.dir}"/>
     </target>
